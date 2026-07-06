@@ -10,7 +10,7 @@ public class Q {
         ad.offerFirst(21);
         System.out.println(ad.getFirst());
         System.out.println(ad.getLast());
-        
+
         System.out.println(ad);
     }
 }
